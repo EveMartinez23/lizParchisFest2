@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Parchís Fest 2 - Liz</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #ff66b2, #ff99cc, #cc99ff);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+        }
+        
+        .invitation-container {
+            max-width: 850px;
+            width: 100%;
+            background-color: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .header-section {
+            background: linear-gradient(90deg, #ff3399, #ff66b2, #ff99cc);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .date-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: white;
+            color: #ff3399;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: bold;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+        }
+        
+        .party-title {
+            font-size: 32px;
+            font-weight: 900;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px;
+            font-family: 'Impact', 'Arial Black', sans-serif;
+            background: linear-gradient(45deg, #ffffff, #ffccff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-transform: uppercase;
+            line-height: 1.2;
+        }
+        
+        .date-time {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .liz0-image {
+            width: 140px;
+            height: 140px;
+            border-radius: 12px;
+            margin: 0 auto;
+            overflow: hidden;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+        
+        .liz0-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* ===== SECCIÓN DE MENSAJE ===== */
+        .message-section {
+            padding: 25px 20px;
+            background-color: #fff5f9;
+        }
+        
+        .message-bubble {
+            background: linear-gradient(135deg, #ff66b2, #ff99cc);
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 10px 20px rgba(255, 51, 153, 0.2);
+            border: 4px solid white;
+            margin-bottom: 20px;
+        }
+        
+        .message-text {
+            font-size: 18px;
+            color: white;
+            line-height: 1.5;
+            font-weight: 600;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+            margin-bottom: 15px;
+        }
+        
+        .img1-container {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+        }
+        
+        .img1-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        /* ===== FIN SECCIÓN MENSAJE ===== */
+        
+        .rules-section {
+            padding: 25px 20px;
+            background: linear-gradient(90deg, #ffccff, #ff99cc);
+            position: relative;
+        }
+        
+        .section-title {
+            font-size: 24px;
+            font-weight: 800;
+            color: #ff3399;
+            margin-bottom: 20px;
+            text-align: center;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+        }
+        
+        .rules-list {
+            background-color: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .rules-list ul {
+            list-style-type: none;
+        }
+        
+        .rules-list li {
+            font-size: 15px;
+            color: #333;
+            margin-bottom: 12px;
+            padding-left: 22px;
+            position: relative;
+            line-height: 1.4;
+        }
+        
+        .rules-list li:before {
+            content: "•";
+            color: #ff3399;
+            font-size: 20px;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+        
+        .calendar-section {
+            padding: 25px 20px;
+            background-color: #f9f9f9;
+            text-align: center;
+        }
+        
+        .calendar-title {
+            font-size: 24px;
+            font-weight: 800;
+            color: #ff3399;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .calendar {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0 auto;
+            max-width: 100%;
+        }
+        
+        .calendar th {
+            background-color: #ff3399;
+            color: white;
+            padding: 10px 3px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .calendar td {
+            padding: 12px 3px;
+            font-size: 16px;
+            font-weight: 600;
+            border: 1px solid #e0e0e0;
+            width: 14.28%;
+        }
+        
+        .highlight-day {
+            background-color: #ff66b2;
+            color: white;
+            border-radius: 50%;
+            position: relative;
+        }
+        
+        .highlight-day::after {
+            content: "";
+            position: absolute;
+            bottom: -4px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 6px;
+            height: 6px;
+            background-color: #ff3399;
+            border-radius: 50%;
+        }
+        
+        .event-details {
+            background-color: white;
+            padding: 25px 20px;
+            text-align: center;
+            border-top: 4px solid #ffccff;
+            border-bottom: 4px solid #ffccff;
+        }
+        
+        .detail-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #ff3399;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+        
+        .location-link {
+            display: inline-block;
+            background-color: #ff3399;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 10px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 8px rgba(255, 51, 153, 0.3);
+        }
+        
+        .location-link:hover {
+            background-color: #ff0066;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(255, 51, 153, 0.4);
+        }
+        
+        .location-link i {
+            margin-right: 8px;
+        }
+        
+        .countdown-section {
+            padding: 25px 20px;
+            text-align: center;
+            background: linear-gradient(90deg, #ffccff, #ff99cc);
+        }
+        
+        .countdown-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #ff3399;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            line-height: 1.2;
+        }
+        
+        .countdown-timer {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .time-unit {
+            background-color: white;
+            border-radius: 12px;
+            padding: 15px 10px;
+            min-width: 70px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            flex: 1;
+            max-width: 80px;
+        }
+        
+        .time-value {
+            font-size: 28px;
+            font-weight: 800;
+            color: #ff3399;
+            line-height: 1;
+            margin-bottom: 5px;
+        }
+        
+        .time-label {
+            font-size: 12px;
+            font-weight: 600;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        /* ===== DIVISIÓN DESPUÉS DEL CONTEO ===== */
+        .division-section {
+            padding: 20px;
+            text-align: center;
+            background-color: #fff5f9;
+        }
+        
+        .division-line {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ff66b2, transparent);
+            margin: 0 auto;
+            max-width: 200px;
+        }
+        
+        /* ===== IMAGEN REGALOS ===== */
+        .regalos-section {
+            padding: 30px 20px;
+            background-color: #fff5f9;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .regalos-image-container {
+            width: 100%;
+            max-width: 500px;
+            position: relative;
+            margin: 0 auto;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .regalos-img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* ===== IMAGEN NOKIA ===== */
+        .nokia-section {
+            padding: 30px 20px;
+            background-color: #fff5f9;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .nokia-image-container {
+            width: 100%;
+            max-width: 500px;
+            position: relative;
+            margin: 0 auto;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .nokia-img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* ===== IMAGEN GIRL ===== */
+        .girl-section {
+            padding: 30px 20px;
+            background-color: #fff5f9;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .girl-image-container {
+            width: 100%;
+            max-width: 500px;
+            position: relative;
+            margin: 0 auto;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .girl-img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* ===== SECCIÓN CÁMARA MODIFICADA ===== */
+        .camera-section {
+            padding: 30px 20px;
+            background-color: #fff5f9;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .camera-image-container {
+            width: 100%;
+            max-width: 500px;
+            position: relative;
+            margin: 0 auto;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .camera-img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* ===== CARRUSEL AL FINAL ===== */
+        .carousel-section {
+            padding: 25px 20px;
+            background: linear-gradient(90deg, #ff3399, #ff66b2);
+            overflow: hidden;
+        }
+        
+        .carousel-title {
+            font-size: 20px;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 20px;
+            text-align: center;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+            line-height: 1.3;
+        }
+        
+        .carousel-container {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            height: 180px;
+        }
+        
+        .carousel-track {
+            display: flex;
+            animation: carouselMove 35s linear infinite;
+            width: calc(160px * 24);
+        }
+        
+        .carousel-slide {
+            width: 160px;
+            height: 160px;
+            flex-shrink: 0;
+            margin: 0 8px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+        }
+        
+        .carousel-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        @keyframes carouselMove {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(calc(-160px * 12));
+            }
+        }
+        
+        /* ===== IMÁGENES DISCO ===== */
+        .disco-image {
+            display: none;
+        }
+        
+        /* ===== MEDIA QUERIES PARA TABLET ===== */
+        @media (min-width: 768px) {
+            body {
+                padding: 20px;
+            }
+            
+            .party-title {
+                font-size: 40px;
+                letter-spacing: 2px;
+            }
+            
+            .date-time {
+                font-size: 22px;
+            }
+            
+            .liz0-image {
+                width: 160px;
+                height: 160px;
+            }
+            
+            .message-section {
+                padding: 30px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .message-bubble {
+                max-width: 600px;
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .message-text {
+                font-size: 20px;
+                margin-bottom: 20px;
+            }
+            
+            .img1-container {
+                width: 140px;
+                height: 140px;
+            }
+            
+            .section-title, .calendar-title {
+                font-size: 28px;
+            }
+            
+            .rules-list li {
+                font-size: 17px;
+            }
+            
+            .calendar th {
+                font-size: 16px;
+                padding: 12px 5px;
+            }
+            
+            .calendar td {
+                font-size: 18px;
+                padding: 14px 5px;
+            }
+            
+            .detail-title {
+                font-size: 22px;
+            }
+            
+            .countdown-title {
+                font-size: 32px;
+            }
+            
+            .time-unit {
+                min-width: 90px;
+                padding: 18px 12px;
+            }
+            
+            .time-value {
+                font-size: 36px;
+            }
+            
+            .time-label {
+                font-size: 14px;
+            }
+            
+            .carousel-container {
+                height: 220px;
+            }
+            
+            .carousel-slide {
+                width: 200px;
+                height: 200px;
+            }
+            
+            .carousel-track {
+                width: calc(200px * 24);
+                animation: carouselMove 30s linear infinite;
+            }
+            
+            @keyframes carouselMove {
+                0% {
+                    transform: translateX(0);
+                }
+                100% {
+                    transform: translateX(calc(-200px * 12));
+                }
+            }
+            
+            /* IMÁGENES TABLET - MÁS GRANDE */
+            .regalos-image-container, .nokia-image-container, .girl-image-container, .camera-image-container {
+                max-width: 600px;
+            }
+            
+            /* DISCOS VISIBLES EN TABLET/DESKTOP */
+            .disco-image {
+                display: block;
+                position: absolute;
+                width: 60px;
+                height: 60px;
+                opacity: 0.7;
+                z-index: 1;
+            }
+            
+            .disco1 {
+                top: 15px;
+                right: 20px;
+                transform: rotate(15deg);
+            }
+            
+            .disco2 {
+                top: 20px;
+                left: 20px;
+                transform: rotate(-10deg);
+            }
+            
+            .disco3 {
+                bottom: 20px;
+                right: 20px;
+                transform: rotate(20deg);
+                top: auto;
+            }
+        }
+        
+        /* ===== MEDIA QUERIES PARA DESKTOP ===== */
+        @media (min-width: 992px) {
+            .invitation-container {
+                max-width: 900px;
+            }
+            
+            .party-title {
+                font-size: 46px;
+                letter-spacing: 3px;
+            }
+            
+            .date-time {
+                font-size: 26px;
+            }
+            
+            .liz0-image {
+                width: 180px;
+                height: 180px;
+            }
+            
+            .message-section {
+                padding: 40px 30px;
+                flex-direction: row;
+                justify-content: center;
+            }
+            
+            .message-bubble {
+                flex-direction: row;
+                text-align: left;
+                padding: 30px 40px;
+                max-width: 700px;
+            }
+            
+            .message-text {
+                flex: 1;
+                font-size: 22px;
+                margin-bottom: 0;
+                padding-right: 30px;
+            }
+            
+            .img1-container {
+                width: 150px;
+                height: 150px;
+                margin: 0;
+            }
+            
+            .section-title, .calendar-title {
+                font-size: 32px;
+            }
+            
+            .rules-list {
+                max-width: 700px;
+                margin: 0 auto;
+            }
+            
+            .rules-list li {
+                font-size: 18px;
+            }
+            
+            .calendar {
+                max-width: 600px;
+            }
+            
+            .calendar th {
+                font-size: 18px;
+            }
+            
+            .calendar td {
+                font-size: 20px;
+            }
+            
+            .countdown-timer {
+                gap: 20px;
+            }
+            
+            .time-unit {
+                min-width: 110px;
+                padding: 20px 15px;
+            }
+            
+            .time-value {
+                font-size: 48px;
+            }
+            
+            .time-label {
+                font-size: 16px;
+            }
+            
+            .carousel-container {
+                height: 250px;
+            }
+            
+            .carousel-slide {
+                width: 230px;
+                height: 230px;
+            }
+            
+            .carousel-track {
+                width: calc(230px * 24);
+            }
+            
+            @keyframes carouselMove {
+                0% {
+                    transform: translateX(0);
+                }
+                100% {
+                    transform: translateX(calc(-230px * 12));
+                }
+            }
+            
+            /* IMÁGENES DESKTOP - AÚN MÁS GRANDE */
+            .regalos-image-container, .nokia-image-container, .girl-image-container, .camera-image-container {
+                max-width: 700px;
+            }
+            
+            .regalos-section, .nokia-section, .girl-section, .camera-section {
+                padding: 40px 20px;
+            }
+            
+            .disco-image {
+                width: 80px;
+                height: 80px;
+            }
+        }
+        
+        /* ===== AJUSTES ESPECIALES PARA PANTALLAS MUY PEQUEÑAS ===== */
+        @media (max-width: 360px) {
+            .party-title {
+                font-size: 26px;
+                letter-spacing: 1px;
+            }
+            
+            .date-time {
+                font-size: 16px;
+            }
+            
+            .liz0-image {
+                width: 110px;
+                height: 110px;
+            }
+            
+            .message-text {
+                font-size: 16px;
+            }
+            
+            .img1-container {
+                width: 100px;
+                height: 100px;
+            }
+            
+            .section-title, .calendar-title {
+                font-size: 22px;
+            }
+            
+            .rules-list li {
+                font-size: 14px;
+            }
+            
+            .calendar th {
+                font-size: 12px;
+                padding: 8px 2px;
+            }
+            
+            .calendar td {
+                font-size: 14px;
+                padding: 10px 2px;
+            }
+            
+            .countdown-title {
+                font-size: 22px;
+            }
+            
+            .time-unit {
+                min-width: 65px;
+                padding: 12px 8px;
+            }
+            
+            .time-value {
+                font-size: 24px;
+            }
+            
+            .carousel-container {
+                height: 150px;
+            }
+            
+            .carousel-slide {
+                width: 140px;
+                height: 140px;
+                margin: 0 6px;
+            }
+            
+            .carousel-track {
+                width: calc(140px * 24);
+            }
+            
+            @keyframes carouselMove {
+                0% {
+                    transform: translateX(0);
+                }
+                100% {
+                    transform: translateX(calc(-140px * 12));
+                }
+            }
+        }
+        
+        /* AJUSTE ESPECIAL PARA IMÁGENES EN MÓVIL GRANDE */
+        @media (min-width: 400px) and (max-width: 767px) {
+            .regalos-image-container, .nokia-image-container, .girl-image-container, .camera-image-container {
+                max-width: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="invitation-container">
+        <!-- Encabezado -->
+        <div class="header-section">
+            <div class="date-badge">21</div>
+            <h1 class="party-title">LIZ PARCHIS FEST2</h1>
+            <div class="date-time">21 FEBRERO 5:30 PM</div>
+            
+            <!-- Imagen de Liz0 -->
+            <div class="liz0-image">
+                <img src="liz0.jpg" alt="Liz">
+            </div>
+        </div>
+        
+        <!-- ===== SECCIÓN DE MENSAJE CON BURBUJA ===== -->
+        <div class="message-section">
+            <div class="message-bubble">
+                <p class="message-text">
+                    Hola amigos, como bien saben mi cumpleaños es el 10 de febrero y fuiste elegido para que el 21 de febrero del presente año me acompañes a festejarlo
+                </p>
+                <div class="img1-container">
+                    <img src="img1.jpg" alt="Imagen decorativa">
+                </div>
+            </div>
+        </div>
+        <!-- ===== FIN SECCIÓN MENSAJE ===== -->
+        
+        <!-- Reglas -->
+        <div class="rules-section">
+            <!-- disco1 en esquina superior derecha de REGLAS PARA ASISTIR -->
+            <img src="disco1.png" alt="Disco" class="disco-image disco1">
+            
+            <h2 class="section-title">REGLAS PARA ASISTIR</h2>
+            <div class="rules-list">
+                <ul>
+                    <li>Hacer caso a todo lo que indique la cumpleañera y cumplir con todas las dinámicas</li>
+                    <li>No estar de amargado o te mando al cebo</li>
+                    <li>Ir temática estilo los 2000's o y2k también si van de mi se acepta</li>
+                    <li>No llevar nada color rojo de ropa</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Calendario -->
+        <div class="calendar-section">
+            <!-- disco2 en esquina superior izquierda del CALENDARIO -->
+            <img src="disco1.png" alt="Disco" class="disco-image disco2">
+            
+            <h2 class="calendar-title">FEBRERO 2026</h2>
+            <table class="calendar">
+                <thead>
+                    <tr>
+                        <th>D</th>
+                        <th>L</th>
+                        <th>M</th>
+                        <th>M</th>
+                        <th>J</th>
+                        <th>V</th>
+                        <th>S</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>6</td>
+                        <td>7</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>9</td>
+                        <td>10</td>
+                        <td>11</td>
+                        <td>12</td>
+                        <td>13</td>
+                        <td>14</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>16</td>
+                        <td>17</td>
+                        <td>18</td>
+                        <td>19</td>
+                        <td>20</td>
+                        <td class="highlight-day">21</td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>23</td>
+                        <td>24</td>
+                        <td>25</td>
+                        <td>26</td>
+                        <td>27</td>
+                        <td>28</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Detalles del evento -->
+        <div class="event-details">
+            <h2 class="detail-title">SÁBADO 21 DE FEBRERO 5:30 PM</h2>
+            <a href="https://maps.app.goo.gl/SRCX48ZHs3VT3uN66" class="location-link" target="_blank">
+                <i class="fas fa-map-marker-alt"></i> VER UBICACIÓN
+            </a>
+        </div>
+        
+        <!-- Contador regresivo -->
+        <div class="countdown-section">
+            <!-- disco3 en esquina INFERIOR derecha del CONTEO -->
+            <img src="disco1.png" alt="Disco" class="disco-image disco3">
+            
+            <h2 class="countdown-title">SOLO FALTAN...</h2>
+            <div class="countdown-timer">
+                <div class="time-unit">
+                    <div class="time-value" id="days">14</div>
+                    <div class="time-label">Días</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="hours">00</div>
+                    <div class="time-label">Horas</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="minutes">00</div>
+                    <div class="time-label">Minutos</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="seconds">00</div>
+                    <div class="time-label">Segundos</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ===== DIVISIÓN DESPUÉS DEL CONTEO ===== -->
+        <div class="division-section">
+            <div class="division-line"></div>
+        </div>
+        
+        <!-- ===== IMAGEN REGALOS ===== -->
+        <div class="regalos-section">
+            <div class="regalos-image-container">
+                <img src="regalos.jpg" alt="Regalos" class="regalos-img">
+            </div>
+        </div>
+        
+        <!-- ===== IMAGEN NOKIA ===== -->
+        <div class="nokia-section">
+            <div class="nokia-image-container">
+                <img src="nokia1.jpg" alt="Nokia" class="nokia-img">
+            </div>
+        </div>
+        
+        <!-- ===== IMAGEN GIRL ===== -->
+        <div class="girl-section">
+            <div class="girl-image-container">
+                <img src="girl.jpg" alt="Girl" class="girl-img">
+            </div>
+        </div>
+        
+        <!-- ===== SECCIÓN CÁMARA (SOLO IMAGEN) ===== -->
+        <div class="camera-section">
+            <div class="camera-image-container">
+                <img src="camara5.jpg" alt="Cámara" class="camera-img">
+            </div>
+        </div>
+        <!-- ===== FIN SECCIÓN CÁMARA ===== -->
+        
+        <!-- ===== CARRUSEL AL FINAL ===== -->
+        <div class="carousel-section">
+            <h2 class="carousel-title">Espero puedas ir tqm atte tu favorita liz💗</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <!-- Todas las imágenes del carrusel -->
+                    <div class="carousel-slide"><img src="liz1.jpeg" alt="Liz 1"></div>
+                    <div class="carousel-slide"><img src="liz2.jpeg" alt="Liz 2"></div>
+                    <div class="carousel-slide"><img src="liz3.jpeg" alt="Liz 3"></div>
+                    <div class="carousel-slide"><img src="liz4.jpeg" alt="Liz 4"></div>
+                    <div class="carousel-slide"><img src="liz5.jpeg" alt="Liz 5"></div>
+                    <div class="carousel-slide"><img src="liz6.jpeg" alt="Liz 6"></div>
+                    <div class="carousel-slide"><img src="liz7.jpeg" alt="Liz 7"></div>
+                    <div class="carousel-slide"><img src="liz8.jpeg" alt="Liz 8"></div>
+                    <div class="carousel-slide"><img src="liz9.jpeg" alt="Liz 9"></div>
+                    <div class="carousel-slide"><img src="liz10.jpeg" alt="Liz 10"></div>
+                    <div class="carousel-slide"><img src="liz11.png" alt="Liz 11"></div>
+                    <div class="carousel-slide"><img src="liz12.png" alt="Liz 12"></div>
+                    <!-- Duplicado para efecto continuo -->
+                    <div class="carousel-slide"><img src="liz1.jpeg" alt="Liz 1"></div>
+                    <div class="carousel-slide"><img src="liz2.jpeg" alt="Liz 2"></div>
+                    <div class="carousel-slide"><img src="liz3.jpeg" alt="Liz 3"></div>
+                    <div class="carousel-slide"><img src="liz4.jpeg" alt="Liz 4"></div>
+                    <div class="carousel-slide"><img src="liz5.jpeg" alt="Liz 5"></div>
+                    <div class="carousel-slide"><img src="liz6.jpeg" alt="Liz 6"></div>
+                    <div class="carousel-slide"><img src="liz7.jpeg" alt="Liz 7"></div>
+                    <div class="carousel-slide"><img src="liz8.jpeg" alt="Liz 8"></div>
+                    <div class="carousel-slide"><img src="liz9.jpeg" alt="Liz 9"></div>
+                    <div class="carousel-slide"><img src="liz10.jpeg" alt="Liz 10"></div>
+                    <div class="carousel-slide"><img src="liz11.png" alt="Liz 11"></div>
+                    <div class="carousel-slide"><img src="liz12.png" alt="Liz 12"></div>
+                </div>
+            </div>
+        </div>
+        <!-- ===== FIN CARRUSEL ===== -->
+    </div>
+
+    <script>
+        // Configurar la fecha del evento (21 de febrero de 2026 a las 5:30 PM)
+        const eventDate = new Date('February 21, 2026 17:30:00').getTime();
+        
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const timeLeft = eventDate - now;
+            
+            // Si el evento ya pasó
+            if (timeLeft < 0) {
+                document.getElementById('days').textContent = '00';
+                document.getElementById('hours').textContent = '00';
+                document.getElementById('minutes').textContent = '00';
+                document.getElementById('seconds').textContent = '00';
+                return;
+            }
+            
+            // Calcular días, horas, minutos y segundos
+            const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+            
+            // Actualizar el contador en la página
+            document.getElementById('days').textContent = days.toString().padStart(2, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        // Actualizar el contador cada segundo
+        setInterval(updateCountdown, 1000);
+        
+        // Llamar a la función una vez para evitar el retraso inicial
+        updateCountdown();
+    </script>
+</body>
+</html>
